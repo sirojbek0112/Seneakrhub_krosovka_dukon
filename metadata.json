@@ -1,0 +1,6 @@
+{
+  "name": "SneakerHub",
+  "description": "Premium cinematic sneaker marketplace featuring curated collections, interactive multi-angle studio showcases, advanced filtering, wishlist, and seamless shopping experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
